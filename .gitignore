@@ -1,0 +1,6 @@
+Arduino/hardware/*
+Arduino/libraries/lodepng-master/*
+Arduino/libraries/NewPing/*
+Arduino/libraries/PNGdec/*
+Arduino/libraries/Seeed_Arduino_UltrasonicRanger-master/*
+CRobot/cmake-build-*/
